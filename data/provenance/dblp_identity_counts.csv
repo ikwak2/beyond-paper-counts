@@ -1,0 +1,7 @@
+scope,role,paper_count,authorship_rows,pid_nonempty,pid_empty,unique_pids,unique_name_strings,normalized_name_identity_rows
+all_saved_2013_2025,all_positions,69256,322896,322896,0,102100,103805,0
+all_saved_2013_2025,first_listed,69256,69256,69256,0,40416,40738,0
+four_venue_history_2013_2024,all_positions,54237,240076,240076,0,79532,80888,0
+four_venue_history_2013_2024,first_listed,54237,54237,54237,0,32047,32309,0
+focal_2018_2024,all_positions,26869,123648,123648,0,48855,49518,0
+focal_2018_2024,first_listed,26869,26869,26869,0,17614,17711,0

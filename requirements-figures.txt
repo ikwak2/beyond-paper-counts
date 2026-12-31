@@ -1,0 +1,8 @@
+# Verified package environment for deterministic summaries and figure rendering; no model refits.
+numpy==2.3.2
+pandas==3.0.2
+matplotlib==3.11.0
+PyMuPDF==1.28.0
+pypdf==6.14.2
+fonttools==4.63.0
+pdfminer.six==20260107

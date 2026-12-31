@@ -1,0 +1,195 @@
+{
+  "scope_counts": [
+    {
+      "scope": "all_saved_2013_2025",
+      "role": "all_positions",
+      "paper_count": 69256,
+      "authorship_rows": 322896,
+      "pid_nonempty": 322896,
+      "pid_empty": 0,
+      "unique_pids": 102100,
+      "unique_name_strings": 103805,
+      "normalized_name_identity_rows": 0
+    },
+    {
+      "scope": "all_saved_2013_2025",
+      "role": "first_listed",
+      "paper_count": 69256,
+      "authorship_rows": 69256,
+      "pid_nonempty": 69256,
+      "pid_empty": 0,
+      "unique_pids": 40416,
+      "unique_name_strings": 40738,
+      "normalized_name_identity_rows": 0
+    },
+    {
+      "scope": "four_venue_history_2013_2024",
+      "role": "all_positions",
+      "paper_count": 54237,
+      "authorship_rows": 240076,
+      "pid_nonempty": 240076,
+      "pid_empty": 0,
+      "unique_pids": 79532,
+      "unique_name_strings": 80888,
+      "normalized_name_identity_rows": 0
+    },
+    {
+      "scope": "four_venue_history_2013_2024",
+      "role": "first_listed",
+      "paper_count": 54237,
+      "authorship_rows": 54237,
+      "pid_nonempty": 54237,
+      "pid_empty": 0,
+      "unique_pids": 32047,
+      "unique_name_strings": 32309,
+      "normalized_name_identity_rows": 0
+    },
+    {
+      "scope": "focal_2018_2024",
+      "role": "all_positions",
+      "paper_count": 26869,
+      "authorship_rows": 123648,
+      "pid_nonempty": 123648,
+      "pid_empty": 0,
+      "unique_pids": 48855,
+      "unique_name_strings": 49518,
+      "normalized_name_identity_rows": 0
+    },
+    {
+      "scope": "focal_2018_2024",
+      "role": "first_listed",
+      "paper_count": 26869,
+      "authorship_rows": 26869,
+      "pid_nonempty": 26869,
+      "pid_empty": 0,
+      "unique_pids": 17614,
+      "unique_name_strings": 17711,
+      "normalized_name_identity_rows": 0
+    }
+  ],
+  "raw_file_hashes_verified": 52,
+  "raw_file_count": 52,
+  "parsing_checks": {
+    "raw_vs_processed_authors": {
+      "left_rows": 322896,
+      "right_rows": 322896,
+      "equal": true,
+      "mismatch_cells": 0
+    },
+    "raw_vs_processed_papers": {
+      "left_rows": 69269,
+      "right_rows": 69269,
+      "equal": true,
+      "mismatch_cells": 0
+    },
+    "processed_vs_marked_identity_fields": {
+      "left_rows": 322896,
+      "right_rows": 322896,
+      "equal": true,
+      "mismatch_cells": 0
+    },
+    "newcomer_flags": {
+      "left_rows": 322896,
+      "right_rows": 322896,
+      "equal": true,
+      "mismatch_cells": 0
+    }
+  },
+  "raw_duplicate_authorship_rows_removed": 0,
+  "raw_duplicate_paper_rows_removed": 0,
+  "cohort_checks": {
+    "qualifying_first_authorships": 12660,
+    "stable_pid_qualifying_first_authorships": 12660,
+    "excluded_missing_pid": 0,
+    "first_year_index_authorships": 12659,
+    "later_qualifying_authorship_rows_not_retained": 1,
+    "unique_retained_pids": 12094,
+    "retained_cohort_person_year_keys_equal": true,
+    "nonqualifying_first_authorship_rows": 14209
+  },
+  "retained_run_hash_checks": [
+    {
+      "kind": "input_sha256",
+      "path": "top_ai_entry/data/processed/accepted_authorships_marked.csv",
+      "exists": true,
+      "recorded_sha256": "b97d5dcb0679b5db1e2da382c2fa2f0fee0735014fbcc67058008e1d39c7ba48",
+      "current_sha256": "b97d5dcb0679b5db1e2da382c2fa2f0fee0735014fbcc67058008e1d39c7ba48",
+      "matches": true
+    },
+    {
+      "kind": "input_sha256",
+      "path": "top_ai_entry/data/processed/accepted_papers_dblp.csv",
+      "exists": true,
+      "recorded_sha256": "7a50c4e566a48a1b27db26f2ab38a35e4bc40a60d68ed7d77eb6b68bb5d3affc",
+      "current_sha256": "7a50c4e566a48a1b27db26f2ab38a35e4bc40a60d68ed7d77eb6b68bb5d3affc",
+      "matches": true
+    },
+    {
+      "kind": "input_sha256",
+      "path": "config/epj_distance_based_analysis_v10.json",
+      "exists": true,
+      "recorded_sha256": "da786c4dfd267199461654653eb7fd4cbc4c6289b3c284e13a8086f8ecfed306",
+      "current_sha256": "da786c4dfd267199461654653eb7fd4cbc4c6289b3c284e13a8086f8ecfed306",
+      "matches": true
+    },
+    {
+      "kind": "input_sha256",
+      "path": "docs/epj_distance_based_analysis_protocol_v1.0.md",
+      "exists": true,
+      "recorded_sha256": "2b917cdd6aaae449830e811a8fc0c659abf49d3e16978fa0894e7533953fa2dc",
+      "current_sha256": "2b917cdd6aaae449830e811a8fc0c659abf49d3e16978fa0894e7533953fa2dc",
+      "matches": true
+    },
+    {
+      "kind": "output_sha256",
+      "path": "outputs/epj_distance_based_v10/private/epj_distance_full_entrant_cohort_private.csv",
+      "exists": true,
+      "recorded_sha256": "4ecf344e4e2aeed275967fb275b6ee2b5a7c2c1f69ca237f1838a0398eb6fb66",
+      "current_sha256": "4ecf344e4e2aeed275967fb275b6ee2b5a7c2c1f69ca237f1838a0398eb6fb66",
+      "matches": true
+    },
+    {
+      "kind": "output_sha256",
+      "path": "outputs/epj_distance_based_v10/private/epj_distance_full_index_papers_private.csv",
+      "exists": true,
+      "recorded_sha256": "5f2d9deb7b64973fe15322f130a1d6cfeb66b0ccacb3c9246e456c37dcd6af93",
+      "current_sha256": "5f2d9deb7b64973fe15322f130a1d6cfeb66b0ccacb3c9246e456c37dcd6af93",
+      "matches": true
+    },
+    {
+      "kind": "output_sha256",
+      "path": "outputs/epj_distance_based_v10/tables/epj_distance_full_stable_pid_coverage.csv",
+      "exists": true,
+      "recorded_sha256": "2765bc5a5c16909411ad625772d31e1fc769c547e1adaa0f64b6d1c3565d1394",
+      "current_sha256": "2765bc5a5c16909411ad625772d31e1fc769c547e1adaa0f64b6d1c3565d1394",
+      "matches": true
+    },
+    {
+      "kind": "output_sha256",
+      "path": "outputs/epj_distance_based_v10/tables/epj_distance_full_cohort_summary.csv",
+      "exists": true,
+      "recorded_sha256": "7e4221f5cf45edbdd7fbe66e75737b6f1339ae1f043cb7755d33ed2e56bb03cd",
+      "current_sha256": "7e4221f5cf45edbdd7fbe66e75737b6f1339ae1f043cb7755d33ed2e56bb03cd",
+      "matches": true
+    }
+  ],
+  "source_code_current_sha256": {
+    "bibliometrics/top_ai_entry/scripts/01_download_dblp.py": "e8068748565df420fb04b5d1e23f120adb2fe195864e9c850d92c531fe444cf9",
+    "bibliometrics/top_ai_entry/scripts/03_build_baseline.py": "5fe7d60959be37a3bc3cba5e2e6c69c3fa2be65b7b9683b927c52ee880df7f01",
+    "bibliometrics/top_ai_entry/src/top_ai_entry/common.py": "758234f4e1b2e859989d012a0a632fc75caae1e8099396e8dbb0797837f00a75",
+    "bibliometrics/top_ai_entry/src/top_ai_entry/metrics.py": "e5d1539e1868e3b7802250a9fa9b02dedb6aa1045a87e5c11e3c939ac36396ba",
+    "ai_geographic_entry/scripts/81_build_epj_distance_full_cohort.py": "96d097b3ae44951ac450f1845ed911713979d178f4200db0d38cc5cb227afb7c",
+    "ai_geographic_entry/scripts/82_scan_epj_distance_full_dblp_histories.py": "b14f9c4b8e32cc7fb8f955d46ffe7ea788c5074e69b0eda44a2f19be24038d30"
+  },
+  "git_head_observed_now": {
+    "bibliometrics/top_ai_entry": "not a Git checkout",
+    "ai_geographic_entry": "not a Git checkout"
+  },
+  "limits": [
+    "Raw conference XML PIDs are DBLP-supplied identities, not an independent identity-accuracy audit.",
+    "A fresh reparse is an audit run; it is not an original collection log.",
+    "Cached provenance timestamps are processing timestamps, not proof of initial HTTP retrieval.",
+    "No original execution commit or independent manual identity-validation counts are established by current source hashes.",
+    "Distinct PID or cohort uniqueness does not validate person identity."
+  ]
+}

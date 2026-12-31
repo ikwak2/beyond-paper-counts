@@ -1,0 +1,9 @@
+{
+  "newly_detected_source_issue": "A focal ICML 2024 record repeats one PID at positions 3 and 4.",
+  "focal_author_position_rows": 123648,
+  "focal_distinct_paper_pid_pairs": 123647,
+  "all_saved_2013_2025_extra_repeated_pid_rows": 6,
+  "focal_extra_repeated_pid_rows": 1,
+  "focal_record_in_retained_entrant_index_papers": false,
+  "impact": "The focal record is not used for entrant entry-team-size covariates. Newcomer history keys are unique author-year keys; coauthor membership uses sets or max flags. No source identity assignment, team count, estimate or interval was changed. This audit records a source-quality limitation; it is not independent disambiguation validation."
+}

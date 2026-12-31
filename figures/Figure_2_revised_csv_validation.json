@@ -1,0 +1,684 @@
+{
+  "status": "PASS",
+  "figure": "Figure_2_revised.pdf",
+  "atol": 1e-09,
+  "rtol": 0,
+  "all_plotted_values_match_csv": true,
+  "checked_numeric_values": 108,
+  "maximum_absolute_error": 0.0,
+  "checks": [
+    {
+      "label": "fig2a Core Anglophone years",
+      "source_file": "analysis/results/figure_data/figure_2_panelA_aggregate_data.csv",
+      "source_fields": [
+        "year"
+      ],
+      "source_values": [
+        2018.0,
+        2019.0,
+        2020.0,
+        2021.0,
+        2022.0,
+        2023.0,
+        2024.0
+      ],
+      "plotted_values": [
+        2018.0,
+        2019.0,
+        2020.0,
+        2021.0,
+        2022.0,
+        2023.0,
+        2024.0
+      ],
+      "count": 7,
+      "max_abs_error": 0.0,
+      "match": true
+    },
+    {
+      "label": "fig2a Core Anglophone PRI",
+      "source_file": "analysis/results/figure_data/figure_2_panelA_aggregate_data.csv",
+      "source_fields": [
+        "pri"
+      ],
+      "source_values": [
+        2.580355768795546,
+        2.603085576328855,
+        2.548679776667287,
+        2.3670218502643365,
+        2.3743405121288266,
+        2.3506752186846147,
+        2.0713027338770984
+      ],
+      "plotted_values": [
+        2.580355768795546,
+        2.603085576328855,
+        2.548679776667287,
+        2.3670218502643365,
+        2.3743405121288266,
+        2.3506752186846147,
+        2.0713027338770984
+      ],
+      "count": 7,
+      "max_abs_error": 0.0,
+      "match": true
+    },
+    {
+      "label": "fig2a All other countries years",
+      "source_file": "analysis/results/figure_data/figure_2_panelA_aggregate_data.csv",
+      "source_fields": [
+        "year"
+      ],
+      "source_values": [
+        2018.0,
+        2019.0,
+        2020.0,
+        2021.0,
+        2022.0,
+        2023.0,
+        2024.0
+      ],
+      "plotted_values": [
+        2018.0,
+        2019.0,
+        2020.0,
+        2021.0,
+        2022.0,
+        2023.0,
+        2024.0
+      ],
+      "count": 7,
+      "max_abs_error": 0.0,
+      "match": true
+    },
+    {
+      "label": "fig2a All other countries PRI",
+      "source_file": "analysis/results/figure_data/figure_2_panelA_aggregate_data.csv",
+      "source_fields": [
+        "pri"
+      ],
+      "source_values": [
+        0.46000804231494946,
+        0.46224457810048997,
+        0.48727634674234915,
+        0.5624907454309038,
+        0.6173059041227977,
+        0.6322210988477465,
+        0.7227997167633017
+      ],
+      "plotted_values": [
+        0.46000804231494946,
+        0.46224457810048997,
+        0.48727634674234915,
+        0.5624907454309038,
+        0.6173059041227977,
+        0.6322210988477465,
+        0.7227997167633017
+      ],
+      "count": 7,
+      "max_abs_error": 0.0,
+      "match": true
+    },
+    {
+      "label": "fig2b Core Anglophone years",
+      "source_file": "analysis/results/figure_data/figure_2_panelB_four_group_data.csv",
+      "source_fields": [
+        "year"
+      ],
+      "source_values": [
+        2018.0,
+        2019.0,
+        2020.0,
+        2021.0,
+        2022.0,
+        2023.0,
+        2024.0
+      ],
+      "plotted_values": [
+        2018.0,
+        2019.0,
+        2020.0,
+        2021.0,
+        2022.0,
+        2023.0,
+        2024.0
+      ],
+      "count": 7,
+      "max_abs_error": 0.0,
+      "match": true
+    },
+    {
+      "label": "fig2b Core Anglophone PRI",
+      "source_file": "analysis/results/figure_data/figure_2_panelB_four_group_data.csv",
+      "source_fields": [
+        "pri"
+      ],
+      "source_values": [
+        2.580355768795546,
+        2.603085576328855,
+        2.548679776667287,
+        2.3670218502643365,
+        2.3743405121288266,
+        2.3506752186846147,
+        2.0713027338770984
+      ],
+      "plotted_values": [
+        2.580355768795546,
+        2.603085576328855,
+        2.548679776667287,
+        2.3670218502643365,
+        2.3743405121288266,
+        2.3506752186846147,
+        2.0713027338770984
+      ],
+      "count": 7,
+      "max_abs_error": 0.0,
+      "match": true
+    },
+    {
+      "label": "fig2b China years",
+      "source_file": "analysis/results/figure_data/figure_2_panelB_four_group_data.csv",
+      "source_fields": [
+        "year"
+      ],
+      "source_values": [
+        2018.0,
+        2019.0,
+        2020.0,
+        2021.0,
+        2022.0,
+        2023.0,
+        2024.0
+      ],
+      "plotted_values": [
+        2018.0,
+        2019.0,
+        2020.0,
+        2021.0,
+        2022.0,
+        2023.0,
+        2024.0
+      ],
+      "count": 7,
+      "max_abs_error": 0.0,
+      "match": true
+    },
+    {
+      "label": "fig2b China PRI",
+      "source_file": "analysis/results/figure_data/figure_2_panelB_four_group_data.csv",
+      "source_fields": [
+        "pri"
+      ],
+      "source_values": [
+        0.4803642105038565,
+        0.46673076069754027,
+        0.5357671704728425,
+        0.6030610448872803,
+        0.8573903949305879,
+        0.8586379000964598,
+        1.1937691401748025
+      ],
+      "plotted_values": [
+        0.4803642105038565,
+        0.46673076069754027,
+        0.5357671704728425,
+        0.6030610448872803,
+        0.8573903949305879,
+        0.8586379000964598,
+        1.1937691401748025
+      ],
+      "count": 7,
+      "max_abs_error": 0.0,
+      "match": true
+    },
+    {
+      "label": "fig2b India years",
+      "source_file": "analysis/results/figure_data/figure_2_panelB_four_group_data.csv",
+      "source_fields": [
+        "year"
+      ],
+      "source_values": [
+        2018.0,
+        2019.0,
+        2020.0,
+        2021.0,
+        2022.0,
+        2023.0,
+        2024.0
+      ],
+      "plotted_values": [
+        2018.0,
+        2019.0,
+        2020.0,
+        2021.0,
+        2022.0,
+        2023.0,
+        2024.0
+      ],
+      "count": 7,
+      "max_abs_error": 0.0,
+      "match": true
+    },
+    {
+      "label": "fig2b India PRI",
+      "source_file": "analysis/results/figure_data/figure_2_panelB_four_group_data.csv",
+      "source_fields": [
+        "pri"
+      ],
+      "source_values": [
+        0.16011110752236687,
+        0.1799125786061325,
+        0.2174229140591916,
+        0.23110049207413438,
+        0.1421349951819393,
+        0.09744146805302119,
+        0.06402193076117024
+      ],
+      "plotted_values": [
+        0.16011110752236687,
+        0.1799125786061325,
+        0.2174229140591916,
+        0.23110049207413438,
+        0.1421349951819393,
+        0.09744146805302119,
+        0.06402193076117024
+      ],
+      "count": 7,
+      "max_abs_error": 0.0,
+      "match": true
+    },
+    {
+      "label": "fig2b Other countries years",
+      "source_file": "analysis/results/figure_data/figure_2_panelB_four_group_data.csv",
+      "source_fields": [
+        "year"
+      ],
+      "source_values": [
+        2018.0,
+        2019.0,
+        2020.0,
+        2021.0,
+        2022.0,
+        2023.0,
+        2024.0
+      ],
+      "plotted_values": [
+        2018.0,
+        2019.0,
+        2020.0,
+        2021.0,
+        2022.0,
+        2023.0,
+        2024.0
+      ],
+      "count": 7,
+      "max_abs_error": 0.0,
+      "match": true
+    },
+    {
+      "label": "fig2b Other countries PRI",
+      "source_file": "analysis/results/figure_data/figure_2_panelB_four_group_data.csv",
+      "source_fields": [
+        "pri"
+      ],
+      "source_values": [
+        0.4825051538846261,
+        0.48523985067006425,
+        0.4973316948737783,
+        0.5798949521261532,
+        0.5652279961375561,
+        0.6032684593719866,
+        0.5946049706305756
+      ],
+      "plotted_values": [
+        0.4825051538846261,
+        0.48523985067006425,
+        0.4973316948737783,
+        0.5798949521261532,
+        0.5652279961375561,
+        0.6032684593719866,
+        0.5946049706305756
+      ],
+      "count": 7,
+      "max_abs_error": 0.0,
+      "match": true
+    },
+    {
+      "label": "fig2c full estimates",
+      "source_file": "analysis/results/additional_files/table_s10_denominator_missingness_bounds.csv",
+      "source_fields": [
+        "observed_endpoint_change"
+      ],
+      "source_values": [
+        -0.43291615548597173,
+        0.5665338563331903,
+        -0.08385714743427342,
+        0.14791780012147232
+      ],
+      "plotted_values": [
+        -0.43291615548597173,
+        0.5665338563331903,
+        -0.08385714743427342,
+        0.14791780012147232
+      ],
+      "count": 4,
+      "max_abs_error": 0.0,
+      "match": true
+    },
+    {
+      "label": "fig2c full lower",
+      "source_file": "analysis/results/additional_files/table_s10_denominator_missingness_bounds.csv",
+      "source_fields": [
+        "assumption_free_change_low"
+      ],
+      "source_values": [
+        -3.3006182907305073,
+        -0.005006396010659442,
+        -0.19977306103899123,
+        -0.26223898277265095
+      ],
+      "plotted_values": [
+        -3.3006182907305073,
+        -0.005006396010659442,
+        -0.19977306103899123,
+        -0.26223898277265095
+      ],
+      "count": 4,
+      "max_abs_error": 0.0,
+      "match": true
+    },
+    {
+      "label": "fig2c full upper",
+      "source_file": "analysis/results/additional_files/table_s10_denominator_missingness_bounds.csv",
+      "source_fields": [
+        "assumption_free_change_high"
+      ],
+      "source_values": [
+        1.8841174492711734,
+        1.1075219735217332,
+        0.05180808626192705,
+        0.45783282971506306
+      ],
+      "plotted_values": [
+        1.8841174492711734,
+        1.1075219735217332,
+        0.05180808626192705,
+        0.45783282971506306
+      ],
+      "count": 4,
+      "max_abs_error": 0.0,
+      "match": true
+    },
+    {
+      "label": "fig2c fractional estimates",
+      "source_file": "analysis/results/additional_files/table_s10_denominator_missingness_bounds.csv",
+      "source_fields": [
+        "observed_endpoint_change"
+      ],
+      "source_values": [
+        -0.4333401461961319,
+        0.5811513496113606,
+        -0.0867886759186831,
+        0.14306497278666463
+      ],
+      "plotted_values": [
+        -0.4333401461961319,
+        0.5811513496113606,
+        -0.0867886759186831,
+        0.14306497278666463
+      ],
+      "count": 4,
+      "max_abs_error": 0.0,
+      "match": true
+    },
+    {
+      "label": "fig2c fractional lower",
+      "source_file": "analysis/results/additional_files/table_s10_denominator_missingness_bounds.csv",
+      "source_fields": [
+        "assumption_free_change_low"
+      ],
+      "source_values": [
+        -3.322153563889506,
+        0.014359169811250294,
+        -0.20490319069760657,
+        -0.26209750476596916
+      ],
+      "plotted_values": [
+        -3.322153563889506,
+        0.014359169811250294,
+        -0.20490319069760657,
+        -0.26209750476596916
+      ],
+      "count": 4,
+      "max_abs_error": 0.0,
+      "match": true
+    },
+    {
+      "label": "fig2c fractional upper",
+      "source_file": "analysis/results/additional_files/table_s10_denominator_missingness_bounds.csv",
+      "source_fields": [
+        "assumption_free_change_high"
+      ],
+      "source_values": [
+        1.900438210603108,
+        1.1164625424317753,
+        0.0519176347513129,
+        0.448760461386187
+      ],
+      "plotted_values": [
+        1.900438210603108,
+        1.1164625424317753,
+        0.0519176347513129,
+        0.448760461386187
+      ],
+      "count": 4,
+      "max_abs_error": 0.0,
+      "match": true
+    }
+  ],
+  "visible_labels": [
+    "Publication year",
+    "2018",
+    "19",
+    "2020",
+    "21",
+    "2022",
+    "23",
+    "2024",
+    "Production-adjusted\nrepresentation index (PRI)",
+    "0.0",
+    "0.5",
+    "1.0",
+    "1.5",
+    "2.0",
+    "2.5",
+    "3.0",
+    "a  Core Anglophone vs\n    all other countries",
+    "Core Anglophone",
+    "All other countries",
+    "Publication year",
+    "2018",
+    "19",
+    "2020",
+    "21",
+    "2022",
+    "23",
+    "2024",
+    "b  All other countries\n    decomposed",
+    "Core Anglophone",
+    "China",
+    "India",
+    "Other countries",
+    "2024 minus 2018 PRI change",
+    "−3",
+    "−2",
+    "−1",
+    "0",
+    "1",
+    "2",
+    "Core Anglophone",
+    "China",
+    "India",
+    "Other countries",
+    "Whole-count numerator",
+    "Fractional-count numerator",
+    "c  Country-missingness bounds under a separate denominator",
+    "Strict first-position fractional denominator; points show its observed change."
+  ],
+  "pdfminer_text": "a  Core Anglophone vs\n    all other countries\n\nb  All other countries\n    decomposed\n\nj\n\nd\ne\nt\ns\nu\nd\na\n-\nn\no\ni\nt\nc\nu\nd\no\nr\nP\n\n)\nI\nR\nP\n(\n\nx\ne\nd\nn\n\ni\n\nn\no\ni\nt\na\nt\nn\ne\ns\ne\nr\np\ne\nr\n\n3.0\n\n2.5\n\n2.0\n\n1.5\n\n1.0\n\n0.5\n\n0.0\n\n2018 19 2020 21 2022 23 2024\nPublication year\n\n2018 19 2020 21 2022 23 2024\nPublication year\n\nCore Anglophone\nAll other countries\n\nCore Anglophone\nChina\nIndia\nOther countries\n\nc  Country-missingness bounds under a separate denominator\n\nStrict first-position fractional denominator; points show its observed change.\n\nCore Anglophone\n\nChina\n\nIndia\n\nOther countries\n\n−3\n\n−2\n\n−1\n\n0\n\n1\n\n2\n\n2024 minus 2018 PRI change\n\nWhole-count numerator\n\nFractional-count numerator\n\n \n \n\f",
+  "pdfminer_only_visible_label_characters": true,
+  "forbidden_raw_counts": {
+    "Additional file": 0,
+    "Panels A and B": 0,
+    "Gray bars": 0,
+    "Table S3": 0,
+    "monotonic": 0,
+    "1289": 0,
+    "1519": 0,
+    "Endpoint change": 0
+  },
+  "forbidden_whitespace_normalized_counts": {
+    "Additional file": 0,
+    "Panels A and B": 0,
+    "Gray bars": 0,
+    "Table S3": 0,
+    "monotonic": 0,
+    "1289": 0,
+    "1519": 0,
+    "Endpoint change": 0
+  },
+  "form_xobjects": [
+    {
+      "xref": 11,
+      "bbox": [
+        -5.3837006,
+        -5.3837006,
+        5.3837006,
+        5.3837006
+      ],
+      "kind": "native marker path",
+      "text_operators": false,
+      "nested_xobject": false
+    },
+    {
+      "xref": 12,
+      "bbox": [
+        -5.3837006,
+        -5.3837006,
+        5.3837006,
+        5.3837006
+      ],
+      "kind": "native marker path",
+      "text_operators": false,
+      "nested_xobject": false
+    },
+    {
+      "xref": 13,
+      "bbox": [
+        -5.258498,
+        -5.258498,
+        5.258498,
+        5.258498
+      ],
+      "kind": "native marker path",
+      "text_operators": false,
+      "nested_xobject": false
+    },
+    {
+      "xref": 14,
+      "bbox": [
+        -5.258498,
+        -5.258498,
+        5.258498,
+        5.258498
+      ],
+      "kind": "native marker path",
+      "text_operators": false,
+      "nested_xobject": false
+    },
+    {
+      "xref": 15,
+      "bbox": [
+        -5.258498,
+        -5.258498,
+        5.258498,
+        5.258498
+      ],
+      "kind": "native marker path",
+      "text_operators": false,
+      "nested_xobject": false
+    },
+    {
+      "xref": 16,
+      "bbox": [
+        -6.1401269,
+        -6.1401269,
+        6.1401269,
+        6.1401269
+      ],
+      "kind": "native marker path",
+      "text_operators": false,
+      "nested_xobject": false
+    },
+    {
+      "xref": 17,
+      "bbox": [
+        -7.1213204,
+        -7.1213204,
+        7.1213204,
+        7.1213204
+      ],
+      "kind": "native marker path",
+      "text_operators": false,
+      "nested_xobject": false
+    },
+    {
+      "xref": 18,
+      "bbox": [
+        -7.1213204,
+        -7.1213204,
+        7.1213204,
+        7.1213204
+      ],
+      "kind": "native marker path",
+      "text_operators": false,
+      "nested_xobject": false
+    }
+  ],
+  "cropped_or_imported_page_forms": 0,
+  "font_family": "DejaVu Sans",
+  "fonts_subset_before_final_save": true,
+  "font_subset_200dpi_pixel_difference": 0,
+  "page_size_pt": [
+    0.0,
+    0.0,
+    475.20001220703125,
+    507.1428527832031
+  ],
+  "output_sha256": "04198caf5b444a2fc56667ee58f60164bb1f38a3d1b016d5eec6ef89ea7dfe44",
+  "layout_and_display_notes": {
+    "panels": "a pooled PRI; b four-group PRI; c separate missingness bounds",
+    "panel_a_xlim": [
+      2017.6,
+      2024.4
+    ],
+    "panel_b_xlim": [
+      2017.6,
+      2024.4
+    ],
+    "panel_ab_ylim": [
+      0,
+      3
+    ],
+    "panel_c_xlim": [
+      -3.55,
+      2.15
+    ],
+    "panel_c_ylim": [
+      -0.5,
+      3.5
+    ],
+    "current_frozen_panel_A_used_directly": "No pooling or ratio recomputation.",
+    "native_marker_forms_are_not_document_pages": true
+  }
+}

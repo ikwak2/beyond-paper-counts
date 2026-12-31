@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "generator_origin": "Recomputed from the analysis inputs and annual roster counts",
+  "models_refitted": false,
+  "archive_commit": "9b8b962eddd87f7279504c3f59d8de34b230e90c",
+  "archive_version": "1.0.2",
+  "input_sha256": {
+    "data/model_inputs/entrant_model_inputs.csv": "1ee7fa533ddb37ee76121b158b2520356c10791d58eba979db97cf28fa9c562a",
+    "data/aggregate/accepted_country_credits.csv": "d30157138dbc29bffdce1a393ed9fda80bb734f918c8bccc8fd0e6f3d66f43df",
+    "results/tables/table_1_analysis_populations.csv": "6de94bdc5c58cf06706e6eab81038460023fce4acffb1551dc9d40594ef1af00",
+    "provenance/release_manifest.json": "b6244457607f973003f12f597122ca226e4985eb126a24b1d4077893823dd137"
+  },
+  "coverage_source": {
+    "path": "data/provenance/country_roster_coverage_by_venue_year.csv",
+    "sha256": "c915cb08267e45faeeec23b84df144e47e19ffdcbf20bce0dcabcc6bdabf9b1e",
+    "basis": "new aggregate export from retained local paper-level country input, matched to all frozen country credits and original roster; see country_coverage_recovery.json"
+  },
+  "generator_sha256": "e3a73e14c9937886e120620e69218af5f935d9f8d54a2607aeeca74b44f366f4",
+  "output_sha256": {
+    "rq3_observed_outcomes_by_coauthor_history.csv": "cbcf72d3e6c80e05db5ffb140640f4b5fc76124b77a12bab9035d8523e0a0696",
+    "rq3_group_descriptives.csv": "e4b42e72e7c16468c225f2759513e76edf4bdaa41e5647165ac53c65bec8b586",
+    "rq3_team_size_overlap.csv": "6b1efd5aaaa856cf23c8bd1b64d070efccb637b94d5c8d830708794cf54ed456",
+    "cohort_sample_flow.csv": "c2ccad1aa50b6a6c794e2d071272e7159c3458cfef82631136203d4f9fbc5f69",
+    "country_coverage_by_year.csv": "20f90c909af1684736b8ee8af7d815d7fa1d7784dc696d5b42d4377bb6bbeb63"
+  },
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "limitations": [
+    "These are descriptive counts, not re-estimated model predictions.",
+    "The newly recovered 2019-2023 roster denominators were not in the original public archive.",
+    "The descriptive summaries were generated separately from the model fits.",
+    "Row-level authorship and affiliation records are not redistributed."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "study_title": "Did the Gate Stop Narrowing?",
+  "history_start_year": 2013,
+  "analysis_start_year": 2018,
+  "analysis_end_year": 2025,
+  "transition_year": 2023,
+  "clean_post_start_year": 2024,
+  "newcomer_lookback_years": 5,
+  "venues": {
+    "ICLR": {
+      "dblp_slug": "iclr",
+      "dblp_file_stems": [
+        "iclr"
+      ]
+    },
+    "ICML": {
+      "dblp_slug": "icml",
+      "dblp_file_stems": [
+        "icml"
+      ]
+    },
+    "NeurIPS": {
+      "dblp_slug": "nips",
+      "dblp_file_stems": [
+        "neurips",
+        "nips"
+      ]
+    },
+    "AAAI": {
+      "dblp_slug": "aaai",
+      "dblp_file_stems": [
+        "aaai"
+      ]
+    }
+  },
+  "core_anglophone_country_codes": [
+    "AU",
+    "CA",
+    "GB",
+    "IE",
+    "NZ",
+    "US"
+  ],
+  "multilingual_special_cases": [
+    "IN",
+    "PH",
+    "SG",
+    "ZA"
+  ],
+  "official_proceedings_benchmarks": {
+    "NeurIPS": {
+      "2024": {
+        "main_track": 4037,
+        "datasets_benchmarks_track": 460,
+        "position_paper_track": 0,
+        "combined_proceedings_min": 4497,
+        "checked_date": "2026-07-31",
+        "source": "https://media.neurips.cc/Conferences/NeurIPS2024/NeurIPS2024-Fact_Sheet.pdf"
+      },
+      "2025": {
+        "main_track": 5290,
+        "datasets_benchmarks_track": 163,
+        "position_paper_track": 40,
+        "combined_proceedings_min": 5493,
+        "checked_date": "2026-07-31",
+        "main_track_source": "https://blog.neurips.cc/2025/09/30/reflections-on-the-2025-review-process-from-the-program-committee-chairs/",
+        "datasets_benchmarks_source": "https://neurips.cc/Conferences/2025/DatasetsBenchmarks/AcceptedPapers",
+        "position_paper_source": "https://blog.neurips.cc/2025/10/02/reflecting-on-the-inaugural-neurips-position-paper-track-a-pilot-year-journey/"
+      }
+    }
+  }
+}

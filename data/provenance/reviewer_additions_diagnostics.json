@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "postreview_scope": true,
+  "gates": {
+    "eto_2018_2024_complete": true,
+    "eto_aggregate_entities_excluded": true,
+    "external_groups_complete": true,
+    "china_direction_agrees": true,
+    "core_direction_agrees": true,
+    "india_direction_agrees": true,
+    "distance_public_cells_ge_5": true,
+    "distance_groups_present": true,
+    "within_two_n_matches_primary": true,
+    "within_two_bootstrap_complete": true
+  },
+  "external_triangulation": {
+    "aggregate_entities_excluded": [
+      "ASEAN",
+      "Africa",
+      "Asia",
+      "EU",
+      "Europe",
+      "Five Eyes",
+      "Global Partnership on Artificial Intelligence",
+      "NATO",
+      "North America and the Caribbean",
+      "OECD",
+      "Oceania",
+      "Quad",
+      "South and Central America"
+    ],
+    "n_aggregate_entities_excluded": 13,
+    "raw_all_entity_credit_2018": 780878,
+    "country_only_credit_2018": 191092,
+    "raw_all_entity_credit_2024": 1533194,
+    "country_only_credit_2024": 423018,
+    "duplicate_country_year_rows": 6,
+    "duplicate_note": "Rows labeled Congo represent two distinct country entities collapsed to one display label; their credits remain separate and are summed in the country-credit denominator."
+  },
+  "distance_exclusions": {
+    "Missing": 795,
+    "Mixed": 139,
+    "Mixed across index papers": 47
+  },
+  "within_two": {
+    "classification": {
+      "eligible_entrants_2018_2022": 6704,
+      "entrants_with_within_two_record": 3789,
+      "within_two_papers": 7903
+    },
+    "model": {
+      "specification": "postreview_within_two_top4",
+      "n": 5122,
+      "formula": "1 + z_distance * experienced + C(index_year) + C(index_venue) + cr(np.log1p(entry_team_size_mean), df=3, constraints='center') + np.log1p(n_index_papers) + np.log1p(n_unique_primary_prior_titles)",
+      "converged": true,
+      "finite_parameters": true,
+      "design_columns": 15,
+      "design_rank": 15,
+      "full_rank": true,
+      "prior_title_count_column": "n_unique_primary_prior_titles",
+      "bootstrap_requested": 2000,
+      "bootstrap_successful": 2000,
+      "distance_q25": 0.06515200436115257,
+      "distance_q75": 0.11293782293796535,
+      "all_categories_present": true,
+      "estimand": "any accepted Top-4 record at index+1 or index+2",
+      "postreview_sensitivity": true
+    }
+  },
+  "source": {
+    "eto_dataset": "Country AI Activity Metrics v1.11.0",
+    "eto_doi": "10.5281/zenodo.19103157",
+    "eto_documentation": "https://eto.tech/dataset-docs/country-ai-activity-metrics/index.html",
+    "eto_zip_sha256": "ce36ddfddf511caa92ac845ccf5663233158945acfb31446195e1ba4088b192f"
+  },
+  "outputs": {
+    "outputs/epj_reviewer_additions_v12/tables/table_s12_external_production_trajectories.csv": "c8c4efed7b747ae31722ac9ac8f66d10407e9b7c1b6c5a3ace0c0968a1c764d6",
+    "outputs/epj_reviewer_additions_v12/tables/table_s13_external_production_endpoints.csv": "2d518f122e3d84c5ec4c039116aacdb3d4b0bf5552b2b15fad0991463d941947",
+    "outputs/epj_reviewer_additions_v12/tables/table_s14_country_group_distance_by_year.csv": "3780d35972d75dc1039c47556fab9d04105cea3362b855dd58ab39581aea7865",
+    "outputs/epj_reviewer_additions_v12/tables/table_s15_country_group_distance_pooled.csv": "2fcabe3fe812a1703b339773bfe1ead44f0b1f016e364e3f2176d500bf003e27",
+    "outputs/epj_reviewer_additions_v12/tables/table_s16_within_two_probabilities.csv": "aab588d543350fc35c5cd90ee36b400c2c1b3c843d0b8ec307de9708c8b01148",
+    "outputs/epj_reviewer_additions_v12/tables/table_s17_within_two_contrasts.csv": "0031c555a63fb46ddd0584e9adab21fad34102c7d3ba0fd01f65e49c40a0707a",
+    "outputs/epj_reviewer_additions_v12/figures/figure_s6_external_production_triangulation.pdf": "8ed0b48b8deb40ad1afa921b23423346a4067036118dd4f5ba1104cd08d1935e",
+    "outputs/epj_reviewer_additions_v12/figures/figure_s6_external_production_triangulation.png": "08655f4234bc402c7a84b18fef56bd55b152170e866b640f6380782550d4b041",
+    "outputs/epj_reviewer_additions_v12/figures/figure_s7_country_group_distance.pdf": "da2947db91ec13f91f2e8a114cf7b73f61c1be6405bcb28dce3e54fa9ca27a28",
+    "outputs/epj_reviewer_additions_v12/figures/figure_s7_country_group_distance.png": "a0bf88aacf9cf906b7e2dfa559d6ec059a2c6312d0bc3e5fea495dd3d9bec135",
+    "outputs/epj_reviewer_additions_v12/figures/figure_s8_within_two_sensitivity.pdf": "1b71732823102d80a349ea86073abf39960eadd1393e10312fdb581e90ac7321",
+    "outputs/epj_reviewer_additions_v12/figures/figure_s8_within_two_sensitivity.png": "8a490df976b33ed81d390428d8e1c313c2d25e17a2ca039dec2e5fcb8c847cfb"
+  }
+}

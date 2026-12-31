@@ -1,0 +1,72 @@
+{
+  "source_commit": "9b8b962eddd87f7279504c3f59d8de34b230e90c",
+  "source_sha256": {
+    "series": "d8b26da7897bb10dea1fc9a451bd19e3014d09807cb80b916d26464d87974a76",
+    "endpoints": "9b8c3134fcf03ebb1de875561fc85af6684c8a9dd774074ffc07c988806f461d"
+  },
+  "selected_codes": [
+    "US",
+    "CN",
+    "GB",
+    "CA",
+    "FR",
+    "DE",
+    "CH",
+    "IL",
+    "JP",
+    "KR",
+    "IN"
+  ],
+  "country_count": 210,
+  "annual_records": 1470,
+  "yearly_totals": [
+    {
+      "year": 2018,
+      "accepted_country_credit_total": 1470,
+      "AI_output_country_credit_total": 86751
+    },
+    {
+      "year": 2019,
+      "accepted_country_credit_total": 1927,
+      "AI_output_country_credit_total": 97572
+    },
+    {
+      "year": 2020,
+      "accepted_country_credit_total": 2606,
+      "AI_output_country_credit_total": 108280
+    },
+    {
+      "year": 2021,
+      "accepted_country_credit_total": 3140,
+      "AI_output_country_credit_total": 125205
+    },
+    {
+      "year": 2022,
+      "accepted_country_credit_total": 3674,
+      "AI_output_country_credit_total": 128917
+    },
+    {
+      "year": 2023,
+      "accepted_country_credit_total": 4862,
+      "AI_output_country_credit_total": 148488
+    },
+    {
+      "year": 2024,
+      "accepted_country_credit_total": 6602,
+      "AI_output_country_credit_total": 161144
+    }
+  ],
+  "created_utc": "2026-10-28T11:23:49.386932+00:00",
+  "file_sha256": {
+    "country_case_timeseries.csv": "07709efe48f3e9ed85f85cf102a7ca1c9c6722cdad354a31e8895259887f6bd8",
+    "country_case_endpoints.csv": "57a05f87596127e44bc812e96f44cf5663a5370a13cb642f7341ee39365a4ac2",
+    "country_all_timeseries.csv": "299507be1f1c6f7c0984f580765a8a17289d0b35584652541979091e36acaaab",
+    "country_all_endpoints.csv": "024f43d999a89835b0b8a15ed4d5d8d6f137357310d425f89c95711f71ba5303",
+    "country_annual_totals.csv": "804136abbcf6bbf15eeb15fe49d212872a93e6b3201149c8dc262f8cb05d7d1c",
+    "country_selection.csv": "4421cdb63c428faea6263b93c4519ecdf9fd8e0ef77ec44a5f648313f0498d04"
+  },
+  "sources": [
+    "analysis/results/additional_files/supplement_table2_all_countries_2018_2024.csv",
+    "analysis/results/additional_files/supplement_table2_all_countries_endpoints.csv"
+  ]
+}

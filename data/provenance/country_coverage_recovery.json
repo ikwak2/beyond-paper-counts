@@ -1,0 +1,13 @@
+{
+  "audit_kind": "new aggregate export from retained local source; no model refit",
+  "country_input_filename": "country_measurement_combined_v01_first_author.csv",
+  "country_input_sha256": "9828be295bc862789b487922feda67d7a60e8b239176f5cf3b443c38af5cf01a",
+  "dblp_roster_filename": "accepted_papers_dblp.csv",
+  "dblp_roster_sha256": "7a50c4e566a48a1b27db26f2ab38a35e4bc40a60d68ed7d77eb6b68bb5d3affc",
+  "frozen_country_credits_sha256": "d30157138dbc29bffdce1a393ed9fda80bb734f918c8bccc8fd0e6f3d66f43df",
+  "roster_keys_equal": true,
+  "frozen_credit_rows_compared": 656,
+  "all_frozen_credit_values_equal_tolerance_1e-8": true,
+  "output_sha256": "c915cb08267e45faeeec23b84df144e47e19ffdcbf20bce0dcabcc6bdabf9b1e",
+  "limitations": "Row-level source file is retained locally and is not redistributed. Equality of derived aggregates and roster keys validates these coverage counts; it does not establish identity correctness or prove an original collection date."
+}

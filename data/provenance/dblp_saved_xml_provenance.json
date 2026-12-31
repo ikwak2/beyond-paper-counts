@@ -1,0 +1,474 @@
+{
+  "created_at": "2026-07-31T06:00:21+00:00",
+  "license": "DBLP metadata are released under CC0 1.0",
+  "snapshots": [
+    {
+      "local_file": "data/raw/dblp/iclr/2013.xml",
+      "records": 23,
+      "retrieved_at": "2026-07-31T05:58:12+00:00",
+      "sha256": "925cac3fdc983f19f95d8f99a4589d4adf597f6dcb8176fcc3d5054c5391ebac",
+      "source_url": "cached",
+      "venue": "ICLR",
+      "year": 2013
+    },
+    {
+      "local_file": "data/raw/dblp/iclr/2014.xml",
+      "records": 35,
+      "retrieved_at": "2026-07-31T05:58:12+00:00",
+      "sha256": "885eef19ba3f24c972c035f4a3c826cd27efb7223709cd23dd8b11f72308ca00",
+      "source_url": "cached",
+      "venue": "ICLR",
+      "year": 2014
+    },
+    {
+      "local_file": "data/raw/dblp/iclr/2015.xml",
+      "records": 31,
+      "retrieved_at": "2026-07-31T05:58:12+00:00",
+      "sha256": "fe8d468d09150d18ca8e81140fc4cbed77f724e141fe57a8fdbd25a48ae4a560",
+      "source_url": "cached",
+      "venue": "ICLR",
+      "year": 2015
+    },
+    {
+      "local_file": "data/raw/dblp/iclr/2016.xml",
+      "records": 80,
+      "retrieved_at": "2026-07-31T05:58:12+00:00",
+      "sha256": "5c0bf2c4b7fed433939bcacc76b27942de4e0480afef6426dbbc88665d25cdb7",
+      "source_url": "cached",
+      "venue": "ICLR",
+      "year": 2016
+    },
+    {
+      "local_file": "data/raw/dblp/iclr/2017.xml",
+      "records": 198,
+      "retrieved_at": "2026-07-31T05:58:12+00:00",
+      "sha256": "f4e2cc6f2a3b0722e73c264223842765ed14eeb560480fb81ab10f0552733d2b",
+      "source_url": "cached",
+      "venue": "ICLR",
+      "year": 2017
+    },
+    {
+      "local_file": "data/raw/dblp/iclr/2018.xml",
+      "records": 336,
+      "retrieved_at": "2026-07-31T05:58:12+00:00",
+      "sha256": "a384776793fbb4c249ab1c0849cb4f0d36e82c1ff3c85d9c5b6c706332ddff37",
+      "source_url": "cached",
+      "venue": "ICLR",
+      "year": 2018
+    },
+    {
+      "local_file": "data/raw/dblp/iclr/2019.xml",
+      "records": 502,
+      "retrieved_at": "2026-07-31T05:58:12+00:00",
+      "sha256": "ae049484775d7470ed9a156b4a977d61aa9ffa0678aa747b752aec09b5684716",
+      "source_url": "cached",
+      "venue": "ICLR",
+      "year": 2019
+    },
+    {
+      "local_file": "data/raw/dblp/iclr/2020.xml",
+      "records": 687,
+      "retrieved_at": "2026-07-31T05:58:12+00:00",
+      "sha256": "4a0325548db9d21a9588266b4dda39a8efc397b0efda781b97f7ebf1c9610436",
+      "source_url": "cached",
+      "venue": "ICLR",
+      "year": 2020
+    },
+    {
+      "local_file": "data/raw/dblp/iclr/2021.xml",
+      "records": 860,
+      "retrieved_at": "2026-07-31T05:58:12+00:00",
+      "sha256": "eaff62d7387ce441cf7a72acf36cdcbec622345579fad3fd35163ecfe6d46160",
+      "source_url": "cached",
+      "venue": "ICLR",
+      "year": 2021
+    },
+    {
+      "local_file": "data/raw/dblp/iclr/2022.xml",
+      "records": 1094,
+      "retrieved_at": "2026-07-31T05:58:12+00:00",
+      "sha256": "4b12bf7e02880c6bd1199568f546123818612e8023d5be9a4c7a2adb297e3b89",
+      "source_url": "cached",
+      "venue": "ICLR",
+      "year": 2022
+    },
+    {
+      "local_file": "data/raw/dblp/iclr/2023.xml",
+      "records": 1573,
+      "retrieved_at": "2026-07-31T05:58:12+00:00",
+      "sha256": "ca0c88f4fa6ae05c0a23fb005c19b7e8e91116a628e43357123f602e3c6841d1",
+      "source_url": "cached",
+      "venue": "ICLR",
+      "year": 2023
+    },
+    {
+      "local_file": "data/raw/dblp/iclr/2024.xml",
+      "records": 2260,
+      "retrieved_at": "2026-07-31T05:58:13+00:00",
+      "sha256": "3f52930d7d81a57bd335248e4147a4e34d75cfd805d4a9f62b64d76e40c67fbe",
+      "source_url": "cached",
+      "venue": "ICLR",
+      "year": 2024
+    },
+    {
+      "local_file": "data/raw/dblp/iclr/2025.xml",
+      "records": 3704,
+      "retrieved_at": "2026-07-31T05:58:13+00:00",
+      "sha256": "dd7fcd337bc00c07040734ada75bb1d915ad4986915204335233d4715b598f0e",
+      "source_url": "cached",
+      "venue": "ICLR",
+      "year": 2025
+    },
+    {
+      "local_file": "data/raw/dblp/icml/2013.xml",
+      "records": 283,
+      "retrieved_at": "2026-07-31T05:58:13+00:00",
+      "sha256": "271971b0b8227f711067b2b180240a678dc2b59185db7f136144e6ae3a12ef5f",
+      "source_url": "cached",
+      "venue": "ICML",
+      "year": 2013
+    },
+    {
+      "local_file": "data/raw/dblp/icml/2014.xml",
+      "records": 310,
+      "retrieved_at": "2026-07-31T05:58:13+00:00",
+      "sha256": "65f80347e4432d0ab2d01cabf13da218bcd9642bdd933ae778ca59e06a6a43fd",
+      "source_url": "cached",
+      "venue": "ICML",
+      "year": 2014
+    },
+    {
+      "local_file": "data/raw/dblp/icml/2015.xml",
+      "records": 270,
+      "retrieved_at": "2026-07-31T05:58:13+00:00",
+      "sha256": "c5c1996dae4ee6ec6cf9c5701149376530a1728a733d455e697b411c7c7d8388",
+      "source_url": "cached",
+      "venue": "ICML",
+      "year": 2015
+    },
+    {
+      "local_file": "data/raw/dblp/icml/2016.xml",
+      "records": 322,
+      "retrieved_at": "2026-07-31T05:58:13+00:00",
+      "sha256": "0fc64a519cec822daf54d3a6a75eaab1b93deb825973fbefcfbe32143e2c006c",
+      "source_url": "cached",
+      "venue": "ICML",
+      "year": 2016
+    },
+    {
+      "local_file": "data/raw/dblp/icml/2017.xml",
+      "records": 434,
+      "retrieved_at": "2026-07-31T05:58:16+00:00",
+      "sha256": "8b259f3ed13aa1d8e7d125b43d99a40bc5a0d91099cf67ec711410bfc968b62a",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/icml/icml2017.xml",
+      "venue": "ICML",
+      "year": 2017
+    },
+    {
+      "local_file": "data/raw/dblp/icml/2018.xml",
+      "records": 621,
+      "retrieved_at": "2026-07-31T05:58:19+00:00",
+      "sha256": "8a6563a6ac1a31fa526fff2c0af38c94e1d03a6e635eb3471df26624d4f92675",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/icml/icml2018.xml",
+      "venue": "ICML",
+      "year": 2018
+    },
+    {
+      "local_file": "data/raw/dblp/icml/2019.xml",
+      "records": 774,
+      "retrieved_at": "2026-07-31T05:58:22+00:00",
+      "sha256": "a7f1e4639939130a0b9ed958142d537d4d55d79d322ebd68f756d77da5756e11",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/icml/icml2019.xml",
+      "venue": "ICML",
+      "year": 2019
+    },
+    {
+      "local_file": "data/raw/dblp/icml/2020.xml",
+      "records": 1085,
+      "retrieved_at": "2026-07-31T05:58:25+00:00",
+      "sha256": "d3196da12728a3514702c1449052356dc00ffef94f5753c187ed5c6f9f41effb",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/icml/icml2020.xml",
+      "venue": "ICML",
+      "year": 2020
+    },
+    {
+      "local_file": "data/raw/dblp/icml/2021.xml",
+      "records": 1183,
+      "retrieved_at": "2026-07-31T05:58:28+00:00",
+      "sha256": "cd0fb2cbf7b5dd27f3a0f9fcbb6d28f13e863b9b452bb3b14f86a14b2c06fae0",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/icml/icml2021.xml",
+      "venue": "ICML",
+      "year": 2021
+    },
+    {
+      "local_file": "data/raw/dblp/icml/2022.xml",
+      "records": 1234,
+      "retrieved_at": "2026-07-31T05:58:31+00:00",
+      "sha256": "2dae8d3685043b43c94b8091785d6a2e8376320d2fe0dd511f8cd7cce526cf3b",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/icml/icml2022.xml",
+      "venue": "ICML",
+      "year": 2022
+    },
+    {
+      "local_file": "data/raw/dblp/icml/2023.xml",
+      "records": 1828,
+      "retrieved_at": "2026-07-31T05:58:35+00:00",
+      "sha256": "9de5cf54fcdc7926a90dab8d42fca0837e05b86e82a304ff2228d51cae5610fc",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/icml/icml2023.xml",
+      "venue": "ICML",
+      "year": 2023
+    },
+    {
+      "local_file": "data/raw/dblp/icml/2024.xml",
+      "records": 2610,
+      "retrieved_at": "2026-07-31T05:58:39+00:00",
+      "sha256": "801f9a15179956a59c77a9b4ec31173843061edda4a8b2448ffc1b8414b6f94e",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/icml/icml2024.xml",
+      "venue": "ICML",
+      "year": 2024
+    },
+    {
+      "local_file": "data/raw/dblp/icml/2025.xml",
+      "records": 3257,
+      "retrieved_at": "2026-07-31T05:58:42+00:00",
+      "sha256": "a09b9ef69efee8b3d99a52610635bd59620f6f0d958eb2a94b0b293bc3a507f4",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/icml/icml2025.xml",
+      "venue": "ICML",
+      "year": 2025
+    },
+    {
+      "local_file": "data/raw/dblp/neurips/2013.xml",
+      "records": 360,
+      "retrieved_at": "2026-07-31T05:58:46+00:00",
+      "sha256": "ed1fce5272a446867add317affeb36e2387ac7aa44e029dabc6059051fb142a0",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/nips/nips2013.xml",
+      "venue": "NeurIPS",
+      "year": 2013
+    },
+    {
+      "local_file": "data/raw/dblp/neurips/2014.xml",
+      "records": 411,
+      "retrieved_at": "2026-07-31T05:58:50+00:00",
+      "sha256": "51f749f6b9d6a9f5e7515fe4235d91cdadf95dfd8e454513519a507d14a26ebe",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/nips/nips2014.xml",
+      "venue": "NeurIPS",
+      "year": 2014
+    },
+    {
+      "local_file": "data/raw/dblp/neurips/2015.xml",
+      "records": 403,
+      "retrieved_at": "2026-07-31T05:58:54+00:00",
+      "sha256": "b1077332d8546846306b4fe98ee6ac28d17372eadf7efca2ecf5903b5b1804c0",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/nips/nips2015.xml",
+      "venue": "NeurIPS",
+      "year": 2015
+    },
+    {
+      "local_file": "data/raw/dblp/neurips/2016.xml",
+      "records": 569,
+      "retrieved_at": "2026-07-31T05:58:58+00:00",
+      "sha256": "2d8c85a7964082fa4accca13e214edc6d5a7509bda3b2c53fd6ec88de54bbf23",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/nips/nips2016.xml",
+      "venue": "NeurIPS",
+      "year": 2016
+    },
+    {
+      "local_file": "data/raw/dblp/neurips/2017.xml",
+      "records": 679,
+      "retrieved_at": "2026-07-31T05:59:03+00:00",
+      "sha256": "66de2e99fd07ac163c99814434d9921e4956b2a5f404551cbddcbff5f66c5bb6",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/nips/nips2017.xml",
+      "venue": "NeurIPS",
+      "year": 2017
+    },
+    {
+      "local_file": "data/raw/dblp/neurips/2018.xml",
+      "records": 1010,
+      "retrieved_at": "2026-07-31T05:59:07+00:00",
+      "sha256": "89df81dad8861b91f22d6c8c662c4b9287d42e80f85e39074dfe6fb70bf0d782",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/nips/nips2018.xml",
+      "venue": "NeurIPS",
+      "year": 2018
+    },
+    {
+      "local_file": "data/raw/dblp/neurips/2019.xml",
+      "records": 1427,
+      "retrieved_at": "2026-07-31T05:59:12+00:00",
+      "sha256": "129e00ca2a8a0d8eefda296cff84b26cf3d75f764b752399b4cefcfcccd8787b",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/nips/nips2019.xml",
+      "venue": "NeurIPS",
+      "year": 2019
+    },
+    {
+      "local_file": "data/raw/dblp/neurips/2020.xml",
+      "records": 1898,
+      "retrieved_at": "2026-07-31T05:59:15+00:00",
+      "sha256": "d845443bca13ff816c4a5c5854ec27b43747d8d2bc9620859d8dc48423dfa2f6",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/nips/neurips2020.xml",
+      "venue": "NeurIPS",
+      "year": 2020
+    },
+    {
+      "local_file": "data/raw/dblp/neurips/2021.xml",
+      "records": 2334,
+      "retrieved_at": "2026-07-31T05:59:19+00:00",
+      "sha256": "bbcf8a9c48ca7505efe1c8ad55d9cd9ec72593c99de81cd969c5a04f40e72749",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/nips/neurips2021.xml",
+      "venue": "NeurIPS",
+      "year": 2021
+    },
+    {
+      "local_file": "data/raw/dblp/neurips/2022.xml",
+      "records": 2834,
+      "retrieved_at": "2026-07-31T05:59:23+00:00",
+      "sha256": "80707ea0402f54035f2c34caaedfafc26e6e0ae0302699e6c8d5cfd308743026",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/nips/neurips2022.xml",
+      "venue": "NeurIPS",
+      "year": 2022
+    },
+    {
+      "local_file": "data/raw/dblp/neurips/2023.xml",
+      "records": 3540,
+      "retrieved_at": "2026-07-31T05:59:27+00:00",
+      "sha256": "fde9a302c31c6605380241983b7a6c0736b93bd92ce821075287d37fb36ac87f",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/nips/neurips2023.xml",
+      "venue": "NeurIPS",
+      "year": 2023
+    },
+    {
+      "local_file": "data/raw/dblp/neurips/2024.xml",
+      "records": 4494,
+      "retrieved_at": "2026-07-31T05:59:31+00:00",
+      "sha256": "3b4238bdc616ae2daa1a71be0cf346ad2b7aab1bfcc132257bb7d7a10837c465",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/nips/neurips2024.xml",
+      "venue": "NeurIPS",
+      "year": 2024
+    },
+    {
+      "local_file": "data/raw/dblp/neurips/2025.xml",
+      "records": 4573,
+      "retrieved_at": "2026-07-31T05:59:35+00:00",
+      "sha256": "3978a421a588ab236d1fa81a2032cc3151a6c18b26a452ba3ef91ff553ebf8b1",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/nips/neurips2025.xml",
+      "venue": "NeurIPS",
+      "year": 2025
+    },
+    {
+      "local_file": "data/raw/dblp/aaai/2013.xml",
+      "records": 251,
+      "retrieved_at": "2026-07-31T05:59:38+00:00",
+      "sha256": "dba384f13f1eb3be7f56e8b7744635dbbf0bb8ced241c06768dcc63de579b35b",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/aaai/aaai2013.xml",
+      "venue": "AAAI",
+      "year": 2013
+    },
+    {
+      "local_file": "data/raw/dblp/aaai/2014.xml",
+      "records": 474,
+      "retrieved_at": "2026-07-31T05:59:41+00:00",
+      "sha256": "c14b41a3da0a240a1afa775e4c6cc6ec6033d68e40a9a80c302a1f9a8045c6f9",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/aaai/aaai2014.xml",
+      "venue": "AAAI",
+      "year": 2014
+    },
+    {
+      "local_file": "data/raw/dblp/aaai/2015.xml",
+      "records": 674,
+      "retrieved_at": "2026-07-31T05:59:44+00:00",
+      "sha256": "d9c4f6fe4e256d1f7d8c80471c961ec128cae72d509b31ff602c36692c58c0f4",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/aaai/aaai2015.xml",
+      "venue": "AAAI",
+      "year": 2015
+    },
+    {
+      "local_file": "data/raw/dblp/aaai/2016.xml",
+      "records": 691,
+      "retrieved_at": "2026-07-31T05:59:47+00:00",
+      "sha256": "bcf3d427c1db5c454eeac97b2a204f292cf2a2e1dfec40a09386c58ca846fe4b",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/aaai/aaai2016.xml",
+      "venue": "AAAI",
+      "year": 2016
+    },
+    {
+      "local_file": "data/raw/dblp/aaai/2017.xml",
+      "records": 786,
+      "retrieved_at": "2026-07-31T05:59:50+00:00",
+      "sha256": "a0a68c42816fe8c2d997ee7092cd275792094d38340382d08984e5ec359973d9",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/aaai/aaai2017.xml",
+      "venue": "AAAI",
+      "year": 2017
+    },
+    {
+      "local_file": "data/raw/dblp/aaai/2018.xml",
+      "records": 1102,
+      "retrieved_at": "2026-07-31T05:59:53+00:00",
+      "sha256": "0ecdf7d79440cf94c641f17b597138d3e3522e9070df19e13799616174348aad",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/aaai/aaai2018.xml",
+      "venue": "AAAI",
+      "year": 2018
+    },
+    {
+      "local_file": "data/raw/dblp/aaai/2019.xml",
+      "records": 1343,
+      "retrieved_at": "2026-07-31T05:59:56+00:00",
+      "sha256": "785e30d3fea5dcec16e7a91568debd4354e199d044379662a277b1948a827097",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/aaai/aaai2019.xml",
+      "venue": "AAAI",
+      "year": 2019
+    },
+    {
+      "local_file": "data/raw/dblp/aaai/2020.xml",
+      "records": 1864,
+      "retrieved_at": "2026-07-31T06:00:00+00:00",
+      "sha256": "f47570a0e49d84508d9e13abf0f0b6582c6d88d89795d3af2357c63e3c4e558a",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/aaai/aaai2020.xml",
+      "venue": "AAAI",
+      "year": 2020
+    },
+    {
+      "local_file": "data/raw/dblp/aaai/2021.xml",
+      "records": 1961,
+      "retrieved_at": "2026-07-31T06:00:03+00:00",
+      "sha256": "9f7d0712cc2aee7e9daf7ef276842533be14f1db48bbff6b325d6d5880643afc",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/aaai/aaai2021.xml",
+      "venue": "AAAI",
+      "year": 2021
+    },
+    {
+      "local_file": "data/raw/dblp/aaai/2022.xml",
+      "records": 1624,
+      "retrieved_at": "2026-07-31T06:00:06+00:00",
+      "sha256": "a0045ece72a1b6f412a01a9f4f85952e73201d7c04a5a9ea7ca965adfd8325d8",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/aaai/aaai2022.xml",
+      "venue": "AAAI",
+      "year": 2022
+    },
+    {
+      "local_file": "data/raw/dblp/aaai/2023.xml",
+      "records": 2021,
+      "retrieved_at": "2026-07-31T06:00:10+00:00",
+      "sha256": "0d3826395790029bf1632594eb26082f40d28785cdd4204e0566d0afe9d46709",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/aaai/aaai2023.xml",
+      "venue": "AAAI",
+      "year": 2023
+    },
+    {
+      "local_file": "data/raw/dblp/aaai/2024.xml",
+      "records": 2866,
+      "retrieved_at": "2026-07-31T06:00:14+00:00",
+      "sha256": "65044d57fe6b9cfeae5e5f434f086ca52dfb803ffe149422ee22f3eedb770caf",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/aaai/aaai2024.xml",
+      "venue": "AAAI",
+      "year": 2024
+    },
+    {
+      "local_file": "data/raw/dblp/aaai/2025.xml",
+      "records": 3486,
+      "retrieved_at": "2026-07-31T06:00:17+00:00",
+      "sha256": "0ec4c857da0064436f32a9680f61d16839eaeef9ae9dd0acc84ec9c9c5b5c431",
+      "source_url": "https://dblp1.uni-trier.de/db/conf/aaai/aaai2025.xml",
+      "venue": "AAAI",
+      "year": 2025
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "scope": "Frozen CSV rendering only; no model fits, bootstrap, re-estimation or collection.",
+  "inputs": {
+    "analysis/results/figure_data/figure_2_panelA_aggregate_data.csv": "4be9fdffffdc06a21ebfb949043fcf91a9bd83e7cf33b1fb94ee07e1803a4689",
+    "analysis/results/figure_data/figure_2_panelB_four_group_data.csv": "b291a77a4b4adb507916498ad07a048204e70d618c489656724e579536d52f90",
+    "analysis/results/additional_files/table_s10_denominator_missingness_bounds.csv": "20442ca778c80e6444698ac799bc2385481f0f55f624690d6d6fa8748bb4bba5",
+    "analysis/data/figure_inputs/figure3_calibration_coordinates.csv": "878c43926eadb6c8c632f0261707894e1a979bd52a107e20938c407367e35a1c",
+    "analysis/results/tables/table_3_annual_distance.csv": "89912a759064538c45d67ede2cc365f8471a144f56930cedf24d440d84e77108",
+    "analysis/results/additional_files/table_s2_distance_calibration_gates.csv": "caca2a7f5c5cb29db0236e958e8abd12157143425b360e9210b6c4551378f9a0"
+  },
+  "crosswalk_sha256": "4abb2b2c7925fa0f718948808d1e056d6034330b22ed6f404ea107583ebf457f",
+  "checked_numeric_values": 697,
+  "maximum_absolute_error": 0.0,
+  "atol": 1e-09,
+  "figures": [
+    {
+      "file": "Figure_2_revised.pdf",
+      "validation": "Figure_2_revised_csv_validation.json",
+      "sha256": "04198caf5b444a2fc56667ee58f60164bb1f38a3d1b016d5eec6ef89ea7dfe44"
+    },
+    {
+      "file": "Figure_4.pdf",
+      "validation": "Figure_4_csv_validation.json",
+      "sha256": "3d87aec420402bb71784e73467170d5ef0df54ef0059d236d8806b63a0a29c8a"
+    }
+  ]
+}

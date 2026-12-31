@@ -1,0 +1,100 @@
+[
+  {
+    "manifest": "epj_distance_full_history_diagnostics.json",
+    "path": "outputs/epj_distance_based_v10/private/epj_distance_full_entrant_cohort_private.csv",
+    "present": true,
+    "bytes": 1553423,
+    "expected_sha256": "4ecf344e4e2aeed275967fb275b6ee2b5a7c2c1f69ca237f1838a0398eb6fb66",
+    "observed_sha256": "4ecf344e4e2aeed275967fb275b6ee2b5a7c2c1f69ca237f1838a0398eb6fb66",
+    "matches": true
+  },
+  {
+    "manifest": "epj_distance_full_history_diagnostics.json",
+    "path": "dblp/dblp.xml.gz",
+    "present": true,
+    "bytes": 1090251449,
+    "expected_sha256": "158c35460ae2f39bcc29ca6d12ee77c28cbf7b24835a047dd5ae40111e7dbd1f",
+    "observed_sha256": "158c35460ae2f39bcc29ca6d12ee77c28cbf7b24835a047dd5ae40111e7dbd1f",
+    "matches": true
+  },
+  {
+    "manifest": "epj_distance_full_history_diagnostics.json",
+    "path": "dblp/dblp.dtd",
+    "present": true,
+    "bytes": 13134,
+    "expected_sha256": "2d864498f9eef9298662df11e3874171ff24cd4a21ab5974f1369c90acdb1ef6",
+    "observed_sha256": "2d864498f9eef9298662df11e3874171ff24cd4a21ab5974f1369c90acdb1ef6",
+    "matches": true
+  },
+  {
+    "manifest": "epj_distance_full_history_diagnostics.json",
+    "path": "config/epj_distance_based_analysis_v10.json",
+    "present": true,
+    "bytes": 870,
+    "expected_sha256": "da786c4dfd267199461654653eb7fd4cbc4c6289b3c284e13a8086f8ecfed306",
+    "observed_sha256": "da786c4dfd267199461654653eb7fd4cbc4c6289b3c284e13a8086f8ecfed306",
+    "matches": true
+  },
+  {
+    "manifest": "epj_distance_full_history_diagnostics.json",
+    "path": "docs/epj_distance_based_analysis_protocol_v1.0.md",
+    "present": true,
+    "bytes": 7368,
+    "expected_sha256": "2b917cdd6aaae449830e811a8fc0c659abf49d3e16978fa0894e7533953fa2dc",
+    "observed_sha256": "2b917cdd6aaae449830e811a8fc0c659abf49d3e16978fa0894e7533953fa2dc",
+    "matches": true
+  },
+  {
+    "manifest": "epj_distance_full_measurement_diagnostics.json",
+    "path": "outputs/epj_distance_based_v10/private/epj_distance_full_entrant_cohort_private.csv",
+    "present": true,
+    "bytes": 1553423,
+    "expected_sha256": "4ecf344e4e2aeed275967fb275b6ee2b5a7c2c1f69ca237f1838a0398eb6fb66",
+    "observed_sha256": "4ecf344e4e2aeed275967fb275b6ee2b5a7c2c1f69ca237f1838a0398eb6fb66",
+    "matches": true
+  },
+  {
+    "manifest": "epj_distance_full_measurement_diagnostics.json",
+    "path": "outputs/epj_distance_based_v10/private/epj_distance_full_index_papers_private.csv",
+    "present": true,
+    "bytes": 2143517,
+    "expected_sha256": "5f2d9deb7b64973fe15322f130a1d6cfeb66b0ccacb3c9246e456c37dcd6af93",
+    "observed_sha256": "5f2d9deb7b64973fe15322f130a1d6cfeb66b0ccacb3c9246e456c37dcd6af93",
+    "matches": true
+  },
+  {
+    "manifest": "epj_distance_full_measurement_diagnostics.json",
+    "path": "outputs/epj_distance_based_v10/private/epj_distance_full_dblp_history_private.csv",
+    "present": true,
+    "bytes": 22795433,
+    "expected_sha256": "f564d341d46d2df1117b4df312b0917d3f58e49da539e1b1896e4be2e75cb35d",
+    "observed_sha256": "f564d341d46d2df1117b4df312b0917d3f58e49da539e1b1896e4be2e75cb35d",
+    "matches": true
+  },
+  {
+    "manifest": "epj_distance_full_measurement_diagnostics.json",
+    "path": "config/epj_distance_based_analysis_v10.json",
+    "present": true,
+    "bytes": 870,
+    "expected_sha256": "da786c4dfd267199461654653eb7fd4cbc4c6289b3c284e13a8086f8ecfed306",
+    "observed_sha256": "da786c4dfd267199461654653eb7fd4cbc4c6289b3c284e13a8086f8ecfed306",
+    "matches": true
+  },
+  {
+    "manifest": "epj_distance_full_measurement_diagnostics.json",
+    "path": "docs/epj_distance_based_analysis_protocol_v1.0.md",
+    "present": true,
+    "bytes": 7368,
+    "expected_sha256": "2b917cdd6aaae449830e811a8fc0c659abf49d3e16978fa0894e7533953fa2dc",
+    "observed_sha256": "2b917cdd6aaae449830e811a8fc0c659abf49d3e16978fa0894e7533953fa2dc",
+    "matches": true
+  },
+  {
+    "current_script": "81_build_epj_distance_full_cohort.py",
+    "equals_archived_script": true
+  },
+  {
+    "current_script": "82_scan_epj_distance_full_dblp_histories.py",
+    "equals_archived_script": true
+  }
+]

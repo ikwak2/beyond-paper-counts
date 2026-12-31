@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+.env.*
+.secrets/
+private/
+cache/
+outputs/
+analysis/source/data/
+analysis/source/deliverables/
+*.log
+.DS_Store

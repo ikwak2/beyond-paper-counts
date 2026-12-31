@@ -1,0 +1,7 @@
+recent_coauthor_history,outcome,n,group_n,percent
+0,no_recurrence,515,752,68.4840425532
+0,coauthor_continuity_only,141,752,18.75
+0,at_least_one_no_index_coauthor,96,752,12.7659574468
+1,no_recurrence,2390,4370,54.6910755149
+1,coauthor_continuity_only,1280,4370,29.290617849
+1,at_least_one_no_index_coauthor,700,4370,16.0183066362

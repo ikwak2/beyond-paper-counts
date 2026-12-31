@@ -1,0 +1,136 @@
+{
+  "status": "PASS",
+  "figures": [
+    {
+      "file": "Figure_3_revised.pdf",
+      "source_sha256": "ea5257bf1577a3e04c556feea318bbf19d9df032c0d1ba34b2e16aa1c4f4796e",
+      "output_sha256": "8295078975be00ee1e683746bcd30faf3bd788697e24d9bc5fe738ba11cece5b",
+      "page_size_unchanged": true,
+      "vector_paths_and_coordinates_unchanged_to_0_001pt": true,
+      "numeric_labels_unchanged_except_requested_separator": true,
+      "quartile_notation_equivalent": true,
+      "embedded_fonts_subset": true,
+      "font_subsetting_pixel_differences_200dpi": 0,
+      "outside_edit_pixel_differences_216dpi": 0,
+      "patches": [
+        {
+          "old": "1,000",
+          "new": "1000",
+          "bbox": [
+            161.1226348876953,
+            269.9272155761719,
+            186.02203369140625,
+            280.0627136230469
+          ],
+          "origin": [
+            161.1226348876953,
+            278.009521484375
+          ],
+          "size": 8.699999809265137,
+          "color": 2373446,
+          "weight": "normal"
+        },
+        {
+          "old": "A",
+          "new": "a",
+          "bbox": [
+            83.7699966430664,
+            0.8237695693969727,
+            91.50999450683594,
+            12.473770141601562
+          ],
+          "origin": [
+            83.7699966430664,
+            10.11376953125
+          ],
+          "size": 10.0,
+          "color": 2373446,
+          "weight": "bold"
+        },
+        {
+          "old": "B",
+          "new": "b",
+          "bbox": [
+            223.16714477539062,
+            0.8237695693969727,
+            230.78713989257812,
+            12.473770141601562
+          ],
+          "origin": [
+            223.16714477539062,
+            10.11376953125
+          ],
+          "size": 10.0,
+          "color": 2373446,
+          "weight": "bold"
+        },
+        {
+          "old": "C",
+          "new": "c",
+          "bbox": [
+            362.56427001953125,
+            0.8237695693969727,
+            369.9042663574219,
+            12.473770141601562
+          ],
+          "origin": [
+            362.56427001953125,
+            10.11376953125
+          ],
+          "size": 10.0,
+          "color": 2373446,
+          "weight": "bold"
+        }
+      ]
+    },
+    {
+      "file": "figure_s1_pri_specification_audit.pdf",
+      "source_sha256": "af4e5a5187917cb2ab910a8b9013b8fe0b7b6530d134be5f919bc8a41454680c",
+      "output_sha256": "d50f73325ac81d5c2648b39ca22cf357f5ba2df0a207b6fe88220a2689228fc8",
+      "page_size_unchanged": true,
+      "vector_paths_and_coordinates_unchanged_to_0_001pt": true,
+      "numeric_labels_unchanged_except_requested_separator": true,
+      "quartile_notation_equivalent": true,
+      "embedded_fonts_subset": true,
+      "font_subsetting_pixel_differences_200dpi": 0,
+      "outside_edit_pixel_differences_216dpi": 0,
+      "patches": [
+        {
+          "old": "A.",
+          "new": "a",
+          "bbox": [
+            49.24800109863281,
+            35.382225036621094,
+            59.396728515625,
+            47.38172912597656
+          ],
+          "origin": [
+            49.24800109863281,
+            44.950927734375
+          ],
+          "size": 10.300000190734863,
+          "color": 0,
+          "weight": "bold"
+        },
+        {
+          "old": "B.",
+          "new": "b",
+          "bbox": [
+            331.0559997558594,
+            35.382225036621094,
+            341.3971862792969,
+            47.38172912597656
+          ],
+          "origin": [
+            331.0559997558594,
+            44.950927734375
+          ],
+          "size": 10.300000190734863,
+          "color": 0,
+          "weight": "bold"
+        }
+      ]
+    }
+  ],
+  "scope": "Retained prior checks for current Figure 3 and S1. Current Figures 2 and 4 are validated by figures/figures_2_4_csv_validation.json."
+}
